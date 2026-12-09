@@ -21,7 +21,7 @@ Flowback shares Wisp’s calm turquoise palette, pale mint surfaces, deep teal d
 | Accent text | `#086B70` | `#69DAD2` |
 | Primary action | `#08777B` | `#08777B` |
 
-- [`app.tamber`](app.tamber) defines the interface’s semantic color tokens. Errors and warnings keep their platform colors.
+- [`app.forma`](app.forma) defines the interface’s semantic color tokens. Errors and warnings keep their platform colors.
 - [`player.css`](cover_engine/studio/player.css) carries the matching palette into the embedded waveform player, comparison controls, and live mix sliders.
 - [`flowback-icon.png`](assets/flowback-icon.png) is the 1254px transparent PNG used in the app and manifest. Exact derives native icon sizes from it. The [generation prompt](assets/flowback-icon.prompt.txt) is kept with the artwork.
 - [`Flowback.xcassets`](modules/apple/Flowback.xcassets) supplies the native turquoise accent. Keep it and the manifest’s `theme_color` aligned with `brand.fill`.

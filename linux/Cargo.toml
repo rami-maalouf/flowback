@@ -11,9 +11,15 @@ name = "exact-cover-linux"
 path = "src/main.rs"
 
 [dependencies]
-exact-logic = { path = "../../expo-exact/logic" }
-exact-linux = { path = "../../expo-exact/host/linux" }
-exact-js = { path = "../../expo-exact/js" }
+exact-logic = { path = "../.exact/checkout/logic" }
+exact-linux = { path = "../.exact/checkout/host/linux" }
+exact-js = { path = "../.exact/checkout/js" }
 
 [build-dependencies]
-exact-js-bake = { path = "../../expo-exact/js/bake" }
+exact-js-bake = { path = "../.exact/checkout/js/bake" }
+
+[dependencies.ibex2-sqlite]
+path = "../.exact/checkout/vendor/ibex/crates/ibex2-sqlite"
+
+[build-dependencies.exact-update-trust-gate]
+path = "../.exact/checkout/tools/update-trust-gate"

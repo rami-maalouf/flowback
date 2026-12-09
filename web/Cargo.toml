@@ -10,10 +10,10 @@ build = "build.rs"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-exact-logic = { path = "../../expo-exact/logic" }
-exact-web = { path = "../../expo-exact/host/web" }
-exact-web-capabilities = { path = "../../expo-exact/host/web-capabilities" }
-exact-js-web = { path = "../../expo-exact/js/web" }
+exact-logic = { path = "../.exact/checkout/logic" }
+exact-web = { path = "../.exact/checkout/host/web" }
+exact-web-capabilities = { path = "../.exact/checkout/host/web-capabilities" }
+exact-js-web = { path = "../.exact/checkout/js/web" }
 
 [build-dependencies]
-exact-js-bake = { path = "../../expo-exact/js/bake" }
+exact-js-bake = { path = "../.exact/checkout/js/bake" }

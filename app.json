@@ -1,5 +1,10 @@
 {
-  "$schema": "../expo-exact/scripts/app.schema.json",
+  "version": "0.1.0",
+  "launch": ["observe"],
+  "moduleConfig": {
+    "observe": { "projectId": "b7b7e035-e668-47c6-82fb-adaac3bc56b7" }
+  },
+  "$schema": ".exact/checkout/scripts/app.schema.json",
   "name": "Flowback",
   "short_name": "Flowback",
   "id": "com.rami.exact-cover",
